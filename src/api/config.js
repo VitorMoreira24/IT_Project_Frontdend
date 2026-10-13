@@ -1,5 +1,5 @@
-export const API_BASE = 'https://vendanza-api.onrender.com/api';
-
+//export const API_BASE = 'https://vendanza-api.onrender.com/api';
+export const API_BASE = 'https://it-project-backend-jjju.onrender.com/api';
  //Desenvolvimento local:
 //export const API_BASE = 'http://localhost:8080/api';
 
