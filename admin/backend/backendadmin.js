@@ -1,8 +1,8 @@
 //#region .......
 
 // Mesma API que o portal React (src/api/config.js) — aluno e direção veem os mesmos dados.
-const API_URL = "'https://it-project-backend-jjju.onrender.com/api/utilizadores";
-const API_INVENTARIO = "'https://it-project-backend-jjju.onrender.com/api/inventario";
+const API_URL = "https://it-project-backend-jjju.onrender.com/api/utilizadores";
+const API_INVENTARIO = "https://it-project-backend-jjju.onrender.com/api/inventario";
 const API_HORARIO = "https://it-project-backend-jjju.onrender.com/api/horario";
 const API_MODALIDADE = "https://it-project-backend-jjju.onrender.com/api/modalidade";
 const API_AULAS = "https://it-project-backend-jjju.onrender.com/api/aulas";
